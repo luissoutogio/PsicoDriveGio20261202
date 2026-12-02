@@ -1,0 +1,6 @@
+{
+  "name": "PsicoDrive Suite v2.0 — Neurodiagnóstico ESP32",
+  "description": "Consola clínica de neurodiagnóstico psicomotor, simulador de muralha de reflexos 60mm, arquitetura de hardware ESP32 BLE/Wi-Fi com LiFePO4 e gerador de código Python/Pygame v2.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
